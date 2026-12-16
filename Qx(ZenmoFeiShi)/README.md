@@ -23,6 +23,8 @@
 
 规则以实际使用为目标持续维护。脚本文件头部通常自带 `[rewrite_local]`、`[task_local]`、`[mitm]` 说明，既可以直接复制使用，也可以作为远程资源引入。
 
+⚡ **在线一键导入**：<https://zenmofeishi.github.io/Qx/> —— 选规则点「一键导入 QX」即可自动添加远程重写与 MITM；带定时任务的脚本会自动复制任务行。
+
 ## 使用方式
 
 1. **安装证书**：Quantumult X → 配置 → 证书，安装并信任 MitM 证书。
@@ -54,7 +56,7 @@ https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/TxvideoAD.snippet, tag=腾
 | 一点万象 | [mixc_signin.js](mixc_signin.js) | App 自动签到 |
 | PingMe | [PingMe.js](PingMe.js) | 自动签到 + 视频奖励领取 |
 | WeTalk | [WeTalk.js](WeTalk.js) | WeTalk 30.6.3 自动签到 + 视频奖励 |
-| QQ 音乐 | [QQMusic.js](QQMusic.js) | 绿钻成长值每日签到，自动刷新 Cookie |
+| QQ 音乐 | [qqmusic.js](qqmusic.js) | 每日签到、全部金币任务与视频领奖，自动获取与刷新 Cookie |
 | 老百姓大药房 | [LKXDYF.js](LKXDYF.js) | 小程序每日签到 |
 | 随乐游 | [SLY.js](SLY.js) | 公众号每日签到 |
 | 莱充 | [LaiChong.js](LaiChong.js) | 小程序签到 + 视频任务 + 分享任务，自动获取与刷新登录态 |
@@ -62,6 +64,7 @@ https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/TxvideoAD.snippet, tag=腾
 | 蔚来 | [NIO.js](NIO.js) | 签到 + 惊喜商城浏览任务 |
 | 皖小能 / 芜湖充换电 | [wxnwhchd.js](wxnwhchd.js) | 双小程序自动签到，自动获取与刷新 CK |
 | 星星充电 | [XXCD.js](XXCD.js) | 星积分每日签到、自动领取任务与奖励，自动获取与刷新 CK |
+| 芜优停车 | [wytc.js](wytc.js) | 芜优停车小程序每日签到与积分任务，自动获取与刷新 CK |
 | B 站星榜 | [TaskHotBiliVideo.js](TaskHotBiliVideo.js) | 定时获取 B 站星榜全网热播 |
 
 ### 去广告与页面净化
@@ -73,8 +76,7 @@ https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/TxvideoAD.snippet, tag=腾
 | 腾讯视频 | [TxvideoAD.snippet](TxvideoAD.snippet) · [Txvideoad.js](Txvideoad.js) | 去除开屏、播放前贴片、暂停广告、多余底栏入口与「我的」页广告、美化我的页面 |
 | 腾讯体育 | [txsports-ad-clean.snippet](txsports-ad-clean.snippet) · [txsports-ad-clean.js](txsports-ad-clean.js) | 去除开屏、底栏会员入口、搜索热词，优化首页与我的页 |
 | 哔哩哔哩 | [bili_view_ad_rewrite.snippet](bili_view_ad_rewrite.snippet) · [bili_view_ad.js](bili_view_ad.js) | gRPC 数据包净化：推荐、搜索、热门、关注页广告与会员推广 |
-| YouTube | [Youtube.snippet](Youtube.snippet) · [youtube.response.js](youtube.response.js) | 去广告、隐藏 Shorts 与播放页内嵌推荐卡 |
-| YouTube 字幕 | [Yt-zh.snippet](Yt-zh.snippet) · [yt-zh-sub.js](yt-zh-sub.js) · [yt-sub-clean.js](yt-sub-clean.js) | 强制使用简体中文字幕 |
+| YouTube | [Youtube.snippet](Youtube.snippet) · [yt-auto-header.js](yt-auto-header.js) · [yt-auto-request.js](yt-auto-request.js) · [yt-auto-response.js](yt-auto-response.js) | 去广告、自动最高画质、Shorts 与首页推荐过滤、原生简体字幕与独立翻译 |
 | 瓜子影视 | [TilingSales_ad_remove.snippet](TilingSales_ad_remove.snippet) · [TilingSales_getNav.js](TilingSales_getNav.js) | 开屏、弹窗、横幅、播放前广告净化，导航与播放接口处理 |
 | 黑料不打烊 | [hlwxx_remove_ads.snippet](hlwxx_remove_ads.snippet) · [hlwxx_remove_ads.js](hlwxx_remove_ads.js) | 网页与播放器广告净化 |
 
@@ -119,7 +121,10 @@ https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/TxvideoAD.snippet, tag=腾
 
 ## 近期更新
 
+- `2026-12-17` 更新 [qqmusic.js](qqmusic.js)，QQ音乐签到与全部金币任务，自动获取与刷新 Cookie
+- `2026-12-17` 新增 [wytc.js](wytc.js)，芜优停车签到与积分任务，自动获取与刷新 CK
 - `2026-12-16` 新增 [XXCD.js](XXCD.js)，星星充电签到与任务，自动获取与刷新 CK
+- `2026-12-16` 更新 [Youtube.snippet](Youtube.snippet) 与 yt-auto 三脚本，替换旧版 YouTube 去广告与字幕规则
 - `2026-12-15` 新增 [wxnwhchd.js](wxnwhchd.js)，皖小能 / 芜湖充换电自动签到，支持自动获取与刷新 CK
 - `2026-12-15` 新增 [LaiChong.js](LaiChong.js)，莱充签到 + 视频 + 分享任务
 - `2026-12-14` 新增 [NIO.js](NIO.js)，蔚来签到与惊喜商城
