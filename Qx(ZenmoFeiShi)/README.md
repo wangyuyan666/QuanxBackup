@@ -56,7 +56,7 @@ https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/TxvideoAD.snippet, tag=腾
 | 一点万象 | [mixc_signin.js](mixc_signin.js) | App 自动签到 |
 | PingMe | [pingme.js](pingme.js) | 每日签到 + 5 次视频奖励，自动获取 CK |
 | WeTalk | [wetalk.js](wetalk.js) | 每日签到 + 5 次视频奖励，自动获取 CK |
-| QQ 音乐 | [qqmusic.js](qqmusic.js) | 每日签到、全部金币任务与视频领奖，自动获取与刷新 Cookie |
+| QQ 音乐 | [qqmusic.js](qqmusic.js) · [qqmusic.snippet](docs/qx/qqmusic.snippet) | 每日签到、续期、抽奖；复查并领取已达标奖励。听歌、收藏、看视频等需在客户端完成，累计视频合并显示进度 |
 | 老百姓大药房 | [LKXDYF.js](LKXDYF.js) | 小程序每日签到 |
 | 随乐游 | [SLY.js](SLY.js) | 公众号每日签到 |
 | 莱充 | [LaiChong.js](LaiChong.js) | 小程序签到 + 视频任务 + 分享任务，自动获取与刷新登录态 |
@@ -106,6 +106,7 @@ https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/TxvideoAD.snippet, tag=腾
 | 虎扑 | [HP.snippet](HP.snippet) | 图库、红点、热搜标签与排行榜净化 |
 | Soul | [Soul.snippet](Soul.snippet) | 广告、开屏与聊天菜单、礼物列表净化 |
 | 酷安 | [KuAn.snippet](KuAn.snippet) | 首页、搜索、话题、我的页卡片净化与资料展示增强 |
+| X 网页版 | [XClean.snippet](XClean.snippet) · [XClean.js](XClean.js) | 去广告、复读水评、引流与高仿账号过滤；外文帖自动翻译（优先官方翻译按钮，无按钮时调用 Grok 翻译显示在原文下方） |
 
 ### 会员与功能解锁
 
@@ -122,6 +123,9 @@ https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/TxvideoAD.snippet, tag=腾
 
 ## 近期更新
 
+- `2026-12-19` 更新 [QQ 音乐 2.0.0](qqmusic.js) · [重写](docs/qx/qqmusic.snippet) · [鲸屿导入](https://zenmofeishi.github.io/Qx/#rule/qqmusic)：每轮启动和每次签到、领奖、抽奖前等待 2 秒。只领可领取的奖励，未达标不再报错；同轮去重，累计视频合并展示。旧用户请同时更新重写与定时任务地址，勿重复添加。
+- `2026-12-18` 更新 [XClean.js](XClean.js) 至 1.3.0，X 自动翻译恢复：无原生翻译按钮的帖子复用当前页面请求头调用官方 Grok 翻译，译文显示在原文下方（仅内存复用，只发往 X 官方接口）
+- `2026-12-18` 新增 [XClean.snippet](XClean.snippet) 与 [XClean.js](XClean.js)，X 网页版去广告与自动翻译：净化广告、复读水评、引流、币圈与高仿账号，外文帖优先点按官方翻译按钮
 - `2026-12-18` 修复 [wxnwhchd.js](wxnwhchd.js)，适配皖小能 / 芜湖充换电新接口域名与路径
 - `2026-12-17` 新增 [laoniangjiu.js](laoniangjiu.js)，老娘舅中式快餐签到与积分商城，自动获取 CK
 - `2026-12-17` 修复 [Didichuxing.snippet](Didichuxing.snippet)，首页 fast/slow 改为字段级净化，修复滴滴搜索页报错
